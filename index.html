@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <title>FUSE Engenharia | Energia Solar e Soluções Elétricas</title>
+</head>
+
+<body>
+  <div id="app">
+    <!-- Header -->
+    <header id="header" class="header">
+      <div class="header-island">
+        <div class="container header-container">
+          <a href="#" class="logo">FUSE <span>Engenharia</span></a>
+          <nav>
+            <ul class="nav-menu">
+              <li><a href="#hero" class="nav-link">INÍCIO</a></li>
+              <li><a href="#about" class="nav-link">SOBRE</a></li>
+              <li><a href="#services" class="nav-link">SERVIÇOS</a></li>
+              <li><a href="#contact" class="nav-link">CONTATO</a></li>
+            </ul>
+          </nav>
+          <a href="#contact" class="btn btn-header">ORÇAMENTO ⚡</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section (Carousel) -->
+      <section id="hero" class="hero">
+        <div class="carousel">
+          <div class="carousel-slide active"
+            style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/assets/hero-slide1.png');">
+          </div>
+          <div class="carousel-slide"
+            style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/assets/hero-slide2.png');">
+          </div>
+        </div>
+        <div class="container hero-container relative-z">
+          <div class="hero-content fade-in-up">
+            <h1 class="hero-title">Engenharia Elétrica e Soluções em Energia de Alta Performance</h1>
+            <p class="hero-subtitle">Especialistas em Energia Solar, Quadros de Comando e Infraestrutura Elétrica.
+              Liderança técnica de Daniel André e direção comercial de Diogo Hofman.</p>
+            <div class="hero-buttons">
+              <a href="#contact" class="btn hero-btn btn-primary">Solicitar Orçamento →</a>
+              <a href="#services" class="btn hero-btn btn-secondary">Conhecer Serviços</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Credibility Strip -->
+      <section class="credibility-strip scroll-reveal">
+        <div class="container credibility-container">
+          <div class="credibility-item">
+            <i class="ph ph-check-circle"></i>
+            <span>+ 7 Anos de Excelência no Agreste</span>
+          </div>
+          <div class="credibility-item">
+            <i class="ph ph-certificate"></i>
+            <span>Engenharia Especializada e Certificada</span>
+          </div>
+          <div class="credibility-item">
+            <i class="ph ph-map-pin"></i>
+            <span>Sede em Caruaru - PE</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section about-section scroll-reveal">
+        <div class="container about-container">
+          <div class="about-content">
+            <h2 class="section-title">A FUSE Engenharia</h2>
+            <p class="about-text">
+              A <strong>FUSE Serviços de Engenharia Elétrica LTDA</strong> é uma referência consolidada no Agreste
+              Pernambucano, fundada em maio de 2018. Nossa atuação vai além de instalações; entregamos segurança
+              jurídica e técnica para residências de alto padrão, indústrias e agro produtores.
+            </p>
+            <p class="about-text">
+              Diferente de empresas que focam apenas em vendas, a FUSE atua em toda a cadeia da infraestrutura elétrica.
+              Sob a direção técnica de <strong>Daniel André</strong>, garantimos a conformidade normativa (NR-10, NBRs),
+              enquanto a direção comercial de <strong>Diogo Hofman</strong> assegura a viabilidade econômica e parcerias
+              estratégicas.
+            </p>
+
+            <div class="mission-values">
+              <div class="mv-item">
+                <i class="ph ph-target"></i>
+                <h3>Missão</h3>
+                <p>Prover soluções de engenharia elétrica seguras e eficientes, impulsionando o desenvolvimento
+                  sustentável da região.</p>
+              </div>
+              <div class="mv-item">
+                <i class="ph ph-eye"></i>
+                <h3>Visão</h3>
+                <p>Ser a principal referência técnica em infraestrutura elétrica e energia solar no Agreste
+                  Pernambucano.</p>
+              </div>
+              <div class="mv-item">
+                <i class="ph ph-handshake"></i>
+                <h3>Valores</h3>
+                <p>Segurança técnica, Transparência comercial e Educação continuada do cliente.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Carousel -->
+      <section id="services" class="section services-section scroll-reveal">
+        <div class="container">
+          <h2 class="section-title services-title">Nossos Serviços</h2>
+          <p class="services-subtitle">Soluções completas em painéis elétricos para todo o Brasil</p>
+
+          <div class="services-carousel-wrapper">
+            <button class="carousel-nav prev" onclick="prevService()">‹</button>
+            <div class="services-carousel">
+              <!-- Service Card 1 (Solar - MOVED TO FIRST) -->
+              <div class="service-carousel-card" onclick="openModal('solar')">
+                <div class="service-card-image"
+                  style="background-image: url('/assets/services/service_paineis_solares_1766614444875.png');"></div>
+                <div class="service-card-content">
+                  <i class="ph ph-sun"></i>
+                  <h3>Energia Solar</h3>
+                  <p>Instalação de painéis fotovoltaicos</p>
+                </div>
+              </div>
+
+              <!-- Service Card 2 (Extension - MOVED TO SECOND) -->
+              <div class="service-carousel-card" onclick="openModal('extensao')">
+                <div class="service-card-image"
+                  style="background-image: url('/assets/services/service_extensao_rede_1766614471155.png');"></div>
+                <div class="service-card-content">
+                  <i class="ph ph-broadcast"></i>
+                  <h3>Extensão de Rede</h3>
+                  <p>Média e baixa tensão</p>
+                </div>
+              </div>
+
+              <!-- Service Card 3 (Lighting - MOVED TO THIRD) -->
+              <div class="service-carousel-card" onclick="openModal('iluminacao')">
+                <div class="service-card-image"
+                  style="background-image: url('/assets/services/service_iluminacao_publica_1766614484342.png');"></div>
+                <div class="service-card-content">
+                  <i class="ph ph-lightbulb"></i>
+                  <h3>Iluminação Pública</h3>
+                  <p>Projetos completos de iluminação</p>
+                </div>
+              </div>
+
+              <!-- Service Card 4 (ORIGINAL 1) -->
+              <div class="service-carousel-card" onclick="openModal('acionamento')">
+                <div class="service-card-image"
+                  style="background-image: url('/assets/services/service_paineis_acionamento_v2_1766615021155.png');">
+                </div>
+                <div class="service-card-content">
+                  <i class="ph ph-lightning"></i>
+                  <h3>Painéis de Acionamento</h3>
+                  <p>Montagem em tempo real</p>
+                </div>
+              </div>
+
+              <!-- Service Card 5 (ORIGINAL 2) -->
+              <div class="service-carousel-card" onclick="openModal('motores')">
+                <div class="service-card-image"
+                  style="background-image: url('/assets/services/service_partida_motores_v2_1766615034411.png');"></div>
+                <div class="service-card-content">
+                  <i class="ph ph-engine"></i>
+                  <h3>Painel para Partida de Motores</h3>
+                  <p>TUC, TUE e circuitos organizados</p>
+                </div>
+              </div>
+
+              <!-- Service Card 6 (ORIGINAL 3) -->
+              <div class="service-carousel-card" onclick="openModal('automacao')">
+                <div class="service-card-image"
+                  style="background-image: url('/assets/services/service_automacao_v2_1766615049386.png');"></div>
+                <div class="service-card-content">
+                  <i class="ph ph-cpu"></i>
+                  <h3>Painéis com Automação</h3>
+                  <p>Controle inteligente e eficiente</p>
+                </div>
+              </div>
+
+              <!-- Service Card 7 (ORIGINAL 4) -->
+              <div class="service-carousel-card" onclick="openModal('residenciais')">
+                <div class="service-card-image"
+                  style="background-image: url('/assets/services/service_paineis_residenciais_1766613419453.png');">
+                </div>
+                <div class="service-card-content">
+                  <i class="ph ph-house"></i>
+                  <h3>Painéis Residenciais</h3>
+                  <p>Rede interna e externa</p>
+                </div>
+              </div>
+
+              <!-- Service Card 8 (ORIGINAL 5) -->
+              <div class="service-carousel-card" onclick="openModal('reforma')">
+                <div class="service-card-image"
+                  style="background-image: url('/assets/services/service_reforma_1766614458148.png');"></div>
+                <div class="service-card-content">
+                  <i class="ph ph-wrench"></i>
+                  <h3>Reforma e Adequação</h3>
+                  <p>Modernização de painéis</p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-nav next" onclick="nextService()">›</button>
+          </div>
+
+          <!-- Custom Solution Banner -->
+          <div class="custom-solution-banner scroll-reveal">
+            <div class="solution-content">
+              <h3>Solução Personalizada?</h3>
+              <p>Fornecemos soluções sob medida para sua indústria ou obra.</p>
+              <a href="#contact" class="btn btn-banner">Solicitar Orçamento →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Excellence/Stats Section -->
+      <section class="section excellence-section scroll-reveal">
+        <div class="container">
+          <div class="section-header text-center">
+            <span class="badge-pill"><i class="ph ph-medal"></i> Números que Falam por Si</span>
+            <h2 class="section-title">Resultados que <span class="highlight">Comprovam</span> Nossa Excelência</h2>
+            <p class="section-subtitle">Mais de 18 anos transformando energia em soluções seguras e eficientes</p>
+          </div>
+
+          <div class="stats-grid-v2">
+            <!-- Stat 1 -->
+            <div class="stat-card-v2">
+              <div class="stat-icon-v2">
+                <i class="ph ph-clock-counter-clockwise"></i>
+              </div>
+              <h3 class="stat-number-v2">18+</h3>
+              <p class="stat-label-v2">Anos de Experiência</p>
+            </div>
+
+            <!-- Stat 2 -->
+            <div class="stat-card-v2">
+              <div class="stat-icon-v2">
+                <i class="ph ph-check-circle"></i>
+              </div>
+              <h3 class="stat-number-v2">500+</h3>
+              <p class="stat-label-v2">Projetos Entregues</p>
+            </div>
+
+            <!-- Stat 3 -->
+            <div class="stat-card-v2">
+              <div class="stat-icon-v2">
+                <i class="ph ph-users"></i>
+              </div>
+              <h3 class="stat-number-v2">200+</h3>
+              <p class="stat-label-v2">Clientes Satisfeitos</p>
+            </div>
+
+            <!-- Stat 4 -->
+            <div class="stat-card-v2">
+              <div class="stat-icon-v2">
+                <i class="ph ph-heart"></i>
+              </div>
+              <h3 class="stat-number-v2">100%</h3>
+              <p class="stat-label-v2">Compromisso</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical/Normative Section -->
+      <section class="section technical-section scroll-reveal">
+        <div class="container">
+          <h2 class="section-title technical-title">Compromisso com a Segurança e Normas</h2>
+          <div class="technical-grid">
+            <div class="technical-item">
+              <i class="ph ph-shield-check"></i>
+              <span>Projetos em conformidade com a NR-10</span>
+            </div>
+            <div class="technical-item">
+              <i class="ph ph-files"></i>
+              <span>Aprovação nas Concessionárias de Energia</span>
+            </div>
+            <div class="technical-item">
+              <i class="ph ph-seal-check"></i>
+              <span>Uso de equipamentos certificados (INMETRO)</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section contact-section-v2 scroll-reveal">
+        <div class="container">
+          <div class="contact-header text-center">
+            <h2 class="section-title">Solicite seu Orçamento</h2>
+            <p class="section-subtitle">Entre em contato conosco e receba uma proposta personalizada para suas
+              necessidades.</p>
+          </div>
+
+          <div class="contact-layout">
+            <!-- Sidebar (Animated Cards) -->
+            <div class="contact-sidebar">
+              <!-- Card 1: Fale Conosco -->
+              <div class="contact-card info-card">
+                <div class="card-header-line"></div>
+                <h3>Fale Conosco</h3>
+                <div class="contact-item">
+                  <div class="icon-circle green">
+                    <i class="ph ph-whatsapp-logo"></i>
+                  </div>
+                  <div>
+                    <span class="label">WhatsApp</span>
+                    <a href="https://wa.me/5581999999999" target="_blank" class="value link">(81) 99999-9999</a>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="icon-circle orange-soft">
+                    <i class="ph ph-envelope"></i>
+                  </div>
+                  <div>
+                    <span class="label">Email</span>
+                    <a href="mailto:contato@fuseengenharia.com.br" class="value link">contato@fuseengenharia.com.br</a>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="icon-circle orange-soft">
+                    <i class="ph ph-clock"></i>
+                  </div>
+                  <div>
+                    <span class="label">Horário de Atendimento</span>
+                    <span class="value">Segunda a Sexta: 8h às 18h</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 2: Atendimento Rápido -->
+              <div class="contact-card urgent-card">
+                <div class="urgent-content">
+                  <h3>Atendimento Rápido</h3>
+                  <p>Precisa de uma resposta urgente? Fale conosco pelo WhatsApp!</p>
+                  <a href="https://wa.me/5581999999999" target="_blank" class="btn btn-white-full">Chamar no
+                    WhatsApp</a>
+                </div>
+              </div>
+
+              <!-- Card 3: Localização (Map Preview) -->
+              <div class="contact-card map-card">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3949.4217126139427!2d-35.97346762414592!3d-8.280629781682855!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7a98b4c20845555%3A0x4a00e5c54e000000!2sEdf.%20Nassau%20Trade%20Center!5e0!3m2!1spt-BR!2sbr!4v1703600000000!5m2!1spt-BR!2sbr"
+                  width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <div class="map-caption">
+                  <div class="icon-pin">
+                    <i class="ph ph-map-pin"></i>
+                  </div>
+                  <div>
+                    <strong>Nossa Localização</strong>
+                    <span>Av. Oswaldo Cruz, 217, Caruaru - PE</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Main Content (Form) -->
+            <div class="contact-main">
+              <div class="form-card">
+                <form class="detailed-form">
+                  <!-- Contact Data Section -->
+                  <h4 class="form-section-title">Dados de Contato</h4>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label>Nome Completo *</label>
+                      <input type="text" placeholder="Seu nome" required>
+                    </div>
+                    <div class="form-group">
+                      <label>Empresa (Opcional)</label>
+                      <input type="text" placeholder="Nome da empresa">
+                    </div>
+                  </div>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label>E-mail Corporativo *</label>
+                      <input type="email" placeholder="seu@empresa.com" required>
+                    </div>
+                    <div class="form-group">
+                      <label>Telefone / WhatsApp *</label>
+                      <input type="tel" placeholder="(11) 99999-9999" required>
+                    </div>
+                  </div>
+
+                  <!-- Project Details Section -->
+                  <h4 class="form-section-title mt-4">Detalhes do Projeto</h4>
+                  <div class="form-group">
+                    <label>Tipo de Serviço *</label>
+                    <div class="custom-select-wrapper">
+                      <select required>
+                        <option value="" disabled selected>Selecione o serviço desejado</option>
+                        <option value="paineis">Painéis Elétricos (Montagem/Manutenção)</option>
+                        <option value="solar">Energia Solar</option>
+                        <option value="automação">Automação Industrial</option>
+                        <option value="laudos">Laudos e Projetos</option>
+                        <option value="outros">Outros</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label>Urgência do Projeto *</label>
+                    <div class="radio-group">
+                      <label class="radio-label">
+                        <input type="radio" name="urgency" value="normal" checked>
+                        <span>Normal (15-30 dias)</span>
+                      </label>
+                      <label class="radio-label">
+                        <input type="radio" name="urgency" value="alta">
+                        <span>Alta (7-15 dias)</span>
+                      </label>
+                      <label class="radio-label">
+                        <input type="radio" name="urgency" value="urgente">
+                        <span class="text-urgent">Urgente (Imediato)</span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label>Descrição do Projeto *</label>
+                    <textarea rows="4"
+                      placeholder="Descreva o que você precisa. Ex: Painel QGBT para indústria alimentícia, 2000A..."></textarea>
+                  </div>
+
+                  <div class="form-group">
+                    <label>Anexar Arquivos (Opcional)</label>
+                    <div class="file-upload-box">
+                      <i class="ph ph-upload-simple"></i>
+                      <p><strong>Clique para selecionar arquivos</strong></p>
+                      <span>PDF, Imagens, CAD (Máx. 5MB)</span>
+                      <input type="file" multiple class="file-input-hidden">
+                    </div>
+                  </div>
+
+                  <div class="form-footer">
+                    <label class="checkbox-label">
+                      <input type="checkbox" required>
+                      <span>Concordo com a política de privacidade e autorizo o contato comercial.</span>
+                    </label>
+                    <button type="submit" class="btn btn-primary-full">
+                      Enviar Solicitação de Orçamento <i class="ph ph-paper-plane-right"></i>
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Floating WhatsApp -->
+      <a href="#" class="floating-whatsapp" title="Fale Conosco"><i class="ph ph-whatsapp-logo"></i></a>
+    </main>
+
+    <footer id="footer" class="footer">
+      <div class="container footer-container">
+        <div class="footer-copy">
+          &copy; 2025 FUSE Engenharia. Todos os direitos reservados.
+        </div>
+        <div class="footer-social">
+          <a href="#"><i class="ph ph-instagram-logo"></i></a>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <!-- Service Detail Modal -->
+  <div id="service-modal" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal()">×</button>
+
+      <div class="modal-header">
+        <div class="modal-icon-wrapper">
+          <i id="modal-icon" class="ph ph-lightning"></i>
+        </div>
+        <h3 id="modal-title" class="modal-title">Título do Serviço</h3>
+      </div>
+
+      <div class="modal-body">
+        <p id="modal-desc" class="modal-description">Descrição detalhada do serviço.</p>
+
+        <h4 class="modal-features-title">Principais características:</h4>
+        <ul id="modal-features" class="modal-features-list">
+          <!-- Features will be populated by JS -->
+        </ul>
+      </div>
+
+      <div class="modal-footer">
+        <a href="#contact" class="btn btn-modal-primary" onclick="closeModal()">Solicitar Orçamento</a>
+        <button class="btn btn-modal-secondary" onclick="closeModal()">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/js/main.js"></script>
+  <script type="module">
+    import '/css/style.css';
+  </script>
+</body>
+
+</html>
